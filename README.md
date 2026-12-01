@@ -49,8 +49,8 @@ Open the workbook in desktop Excel (Windows) to use the Power Pivot data model, 
 
 ## Screenshots
 
-![Dashboard](screenshots/01_dashboard.png)
-![Data model](screenshots/02_data_model.png)
+![Dashboard](/01_dashboard.png)
+![Data model](/02_data_model.png)
 
 ## Tools
 
